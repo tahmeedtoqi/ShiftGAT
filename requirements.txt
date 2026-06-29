@@ -1,0 +1,9 @@
+torch
+torch_geometric
+torch_scatter
+rdkit
+tqdm
+numpy
+pandas
+matplotlib
+scikit-learn
